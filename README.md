@@ -59,21 +59,6 @@ Para escalar, las consultas al mapa y a los eventos necesitarían paginación, �
 
 Los commits recientes describen cambios de interfaz y funcionalidades del prototipo. El commit inicial `Add files via upload` tiene un mensaje genérico porque correspondió a la primera carga del proyecto; este README conserva el contexto que no aparece en ese mensaje. Desde esta etapa, los mensajes de commit deben incluir la decisión y su motivo cuando el cambio afecte producto, seguridad o escalabilidad.
 
-## Autoevaluación
-
-El LO en el que más crecí fue el relacionado con diseño, prototipado e iteración de un producto digital.  
-Mi evidencia inicial es el primer mockup desplegado, que comunicaba la idea de recomendar planes.  
-Después convertí esa pantalla en un flujo más completo con mapa, grupos y agenda.  
-El cambio del commit `Actualizar mockup a hang-out con mapa y agenda` muestra esa transición verificable.  
-Más adelante, agregué la vista de Ciudad de México para que las recomendaciones tuvieran contexto espacial.  
-También incorporé un flujo de creación de eventos con fecha, hora, lugar y visibilidad.  
-Esto me obligó a pensar en una secuencia de uso, no solo en cómo se ve la pantalla inicial.  
-Al revisar el proyecto, identifiqué que los eventos creados viven solo en memoria del navegador.  
-Ese límite me ayudó a distinguir entre una interacción demostrable y una función real de producto.  
-También reconocí que fotos privadas y códigos de invitación requieren autenticación y reglas de acceso.  
-La sección de decisiones documenta por qué no afirmo que esas partes ya sean seguras.  
-Mi siguiente iteración sería añadir persistencia y autorización por círculo antes de ampliar el alcance.
-
 ## Próximos pasos
 
 - Añadir autenticación de usuarios.
